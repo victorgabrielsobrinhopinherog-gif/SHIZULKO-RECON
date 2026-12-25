@@ -1,0 +1,205 @@
+⚡ SHIZULKO-RECON
+
+ZERO DAY RESEARCH // PASSIVE INTELLIGENCE
+
+<p align="center">
+  <strong>Passive Reconnaissance & Public Infrastructure Intelligence</strong>
+</p><p align="center">
+  <img src="https://img.shields.io/badge/Python-3-blue?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Version-1.0.0-00BFFF?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Research-Passive-00BFFF?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Status-Development-yellow?style=for-the-badge">
+</p>---
+
+🇧🇷 SOBRE O PROJETO
+
+SHIZULKO-RECON é uma ferramenta de reconhecimento passivo desenvolvida em Python para coletar e organizar informações técnicas públicas de domínios autorizados.
+
+O projeto foi criado com foco em aprendizado de cibersegurança, análise de infraestrutura, reconhecimento de redes e pesquisa técnica.
+
+Seu objetivo é fornecer uma visão inicial de informações públicas relacionadas a um domínio, organizando os resultados em relatórios JSON.
+
+Funcionalidades atuais
+
+- Resolução DNS de domínios.
+- Consulta de informações de certificados HTTPS.
+- Identificação da versão TLS negociada.
+- Consulta de metadados básicos de respostas HTTP.
+- Identificação de códigos de status HTTP.
+- Registro de informações em arquivos JSON.
+- Organização automática dos relatórios.
+- Identificação temporal das consultas em UTC.
+
+🧰 TECNOLOGIAS
+
+O projeto utiliza bibliotecas nativas do Python:
+
+Tecnologia| Finalidade
+Python| Linguagem principal
+socket| Resolução DNS e conexões
+ssl| Inspeção de certificados TLS
+urllib| Requisições HTTP
+argparse| Interface de linha de comando
+json| Estruturação dos relatórios
+pathlib| Gerenciamento de arquivos
+
+Não é necessário instalar bibliotecas externas para executar a versão atual.
+
+---
+
+💻 INSTALAÇÃO
+
+Linux
+
+Clone o repositório:
+
+git clone https://github.com/victorgabrielsobrinhopinherog-gif/SHIZULKO-RECON.git
+
+Entre na pasta:
+
+cd SHIZULKO-RECON
+
+Execute:
+
+python3 shizulko_recon.py --help
+
+Android / Termux
+
+Com o Python disponível no Termux:
+
+pkg update && pkg upgrade
+pkg install python git
+
+Clone o projeto:
+
+git clone https://github.com/victorgabrielsobrinhopinherog-gif/SHIZULKO-RECON.git
+
+Entre no diretório:
+
+cd SHIZULKO-RECON
+
+Verifique a ferramenta:
+
+python shizulko_recon.py --help
+
+---
+
+🚀 EXECUÇÃO
+
+Formato básico:
+
+python3 shizulko_recon.py dominio-autorizado.com
+
+Definindo diretório de saída:
+
+python3 shizulko_recon.py dominio-autorizado.com --output reports
+
+O domínio utilizado deve pertencer ao pesquisador ou estar coberto por autorização explícita de análise.
+
+Estrutura dos relatórios
+
+Após a execução, a ferramenta cria automaticamente:
+
+SHIZULKO-RECON/
+│
+├── shizulko_recon.py
+│
+└── reports/
+    └── dominio_autorizado_com_report.json
+
+O relatório contém:
+
+- Nome e versão da ferramenta.
+- Domínio analisado.
+- Data e horário da consulta.
+- Resultados DNS.
+- Informações do certificado HTTPS.
+- Metadados da resposta HTTP.
+
+---
+
+🔐 SEGURANÇA E USO RESPONSÁVEL
+
+SHIZULKO-RECON foi desenvolvido para fins educacionais e pesquisa de segurança autorizada.
+
+Regras de utilização:
+
+- Utilize somente domínios próprios ou autorizados.
+- Respeite os limites e as regras de cada programa de segurança.
+- Não utilize os resultados para invadir sistemas.
+- Não tente acessar informações privadas.
+- Não utilize a ferramenta para prejudicar terceiros.
+
+O projeto não é um scanner de vulnerabilidades nem uma ferramenta de exploração.
+
+---
+
+🗺️ ROADMAP
+
+Evoluções planejadas para versões futuras:
+
+- [ ] Melhorias na interface do terminal.
+- [ ] Relatórios HTML.
+- [ ] Exportação de relatórios em diferentes formatos.
+- [ ] Melhor tratamento de erros.
+- [ ] Testes automatizados.
+- [ ] Documentação técnica ampliada.
+- [ ] Melhorias na organização dos resultados.
+
+Os itens acima são planos de desenvolvimento, não funcionalidades já implementadas.
+
+---
+
+🇺🇸 ENGLISH VERSION
+
+About
+
+SHIZULKO-RECON is a Python-based passive reconnaissance project designed to collect and organize basic public domain infrastructure information.
+
+Current capabilities include:
+
+- DNS resolution.
+- HTTPS certificate metadata inspection.
+- TLS version identification.
+- Basic HTTP response metadata.
+- JSON report generation.
+- UTC timestamp recording.
+
+Requirements
+
+- Python 3.
+- Linux or Android with Termux.
+- Internet connectivity.
+
+No third-party Python dependencies are required by the current implementation.
+
+Responsible Use
+
+This project is intended for educational purposes and authorized security research only.
+
+Always obtain permission before examining systems or infrastructure that you do not own.
+
+---
+
+👨‍💻 PROJECT IDENTITY
+
+SHIZULKO // ZERO DAY RESEARCH
+
+Independent cybersecurity research project.
+
+Focus:
+
+- Cybersecurity
+- Python Development
+- Passive Reconnaissance
+- Infrastructure Intelligence
+- Security Research
+
+Built through code. Proven through research.
+
+---
+
+<p align="center">
+  <strong>SHIZULKO-RECON</strong><br>
+  ZERO DAY RESEARCH
+</p>
